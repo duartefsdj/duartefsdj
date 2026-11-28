@@ -3,7 +3,6 @@
 Atuo na interseção entre **Cibersegurança, Infraestrutura de Redes e Desenvolvimento**, com experiência prática na administração de servidores, gerenciamento de containers, redes corporativas e liderança de equipes técnicas.
 
 * 🛡️ Foco atual: **Cibersegurança (Red Team / Blue Team), Ethical Hacking e Hardening de Servidores**
-* 🏆 Conquista recente: **2º Lugar no Capture The Flag (CTF)** promovido pelo 52º CT do Exército Brasileiro
 * 📚 Certificações: **Google, Microsoft, Palo Alto Networks e Cisco (Ethical Hacker & Networking)**
 * 📫 Contato: [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabiosd-junior/)
 
@@ -32,4 +31,4 @@ Atuo na interseção entre **Cibersegurança, Infraestrutura de Redes e Desenvol
 
 ### 📊 Estatísticas
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=dark&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=duartefsdj&show_icons=true&theme=dark&hide_border=true)
