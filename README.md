@@ -28,7 +28,3 @@ Atuo na interseção entre **Cibersegurança, Infraestrutura de Redes e Desenvol
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
-
-### 📊 Estatísticas
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=duartefsdj&show_icons=true&theme=dark&hide_border=true)
