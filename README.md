@@ -2,7 +2,7 @@
 
 Atuo na interseção entre **Cibersegurança, Infraestrutura de Redes e Desenvolvimento**, com experiência prática na administração de servidores, gerenciamento de containers, redes corporativas e liderança de equipes técnicas.
 
-* 🛡️ Foco atual: **Cibersegurança (Red Team / Blue Team), Ethical Hacking e Hardening de Servidores**
+* 🛡️ Foco atual: **DevOps & Cloud (em transição) com base em Infraestrutura e Cibersegurança**
 * 📚 Certificações: **Google, Microsoft, Palo Alto Networks e Cisco (Ethical Hacker & Networking)**
 * 📫 Contato: [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabiosd-junior/)
 
